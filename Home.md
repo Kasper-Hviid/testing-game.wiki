@@ -1,3 +1,6 @@
 ### Test the best
-Welcome to the testing-game wiki!
+Here's some ideas
+* Eating
+* Drinking
+* Expressing opinions
 Yeah ...
